@@ -39,3 +39,5 @@ It is entirely up to you how you are structuring your Jekyll data. You can have 
 Theoretically, you could also have an external plugin provide language data by changing this setting to the reference object provided by the plugin. If the plugin populates an object with the Jekyll-internal reference `site.external_plugin.lang`, the `language_data` configuration setting should be `external_plugin.lang.%%`.
 
 The second key, `language_includes_dir`, works similar to Jekyll's `includes_dir` configuration setting. By default, it is set to `_i18n`. This is where language-specific includes are stored. For each language, there is one sub-directory. The `tinclude` liquid tag then picks the appropriate sub-directory for the language to render.
+
+[ruby-gem]: https://rubygems.org/gems/jekyll-language-plugin
