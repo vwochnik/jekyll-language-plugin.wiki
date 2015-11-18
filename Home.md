@@ -11,9 +11,9 @@ Welcome to the Jekyll Language Plugin Wiki! Here, you will learn how to setup th
 
 ## Table of Contents
 
-* [[Getting-Started]]
-* [[YAML-front-matter]]
-* [[Translation-of-Layouts]]
-* [[Translation-Liquid-Tag]]
-* [[Language-Specific-Include-Tag]]
-* [[Date-Translation-Liquid-Tag]]
+* [[Getting Started|Getting-Started]]
+* [[YAML front-matter|YAML-front-matter]]
+* [[Translation of Layouts|Translation-of-Layouts]]
+* [[Translation Liquid Tag|Translation-Liquid-Tag]]
+* [[Language-Specific Include Tag|Language-Specific-Include-Tag]]
+* [[Date Translation Tag|Date-Translation-Liquid-Tag]]
