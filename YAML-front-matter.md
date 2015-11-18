@@ -1,0 +1,21 @@
+Every page or post, that needs to be translated must either have a `language` key or a `languages` array inside its YAML front-matter. Additionally, it may also have an `subset` key which tells the plugin to traverse further into the language data. This allows for an abridged access of language strings within the page or post.
+
+So if you want to print out `home.welcome`, you can abbreviate that to `welcome` if you have the `subset` key set to `home` in the YAML front-matter. Also works with dot-notation, e.g. `home.welcome.heading` becomes `welcome.heading`. You can also have dot-notation in the `subset` key by the way.
+
+## Example
+
+```
+---
+layout: default
+languages:
+- en
+- de
+subset: home
+---
+<h1>{% t 'welcome' %}</h1>
+<p>{% t 'message' %}</p>
+```
+
+Upon build, the plugin will create two separate translations into `/en` and `/de` subdirectories within the destination directory with an identical filename.
+
+Provided that `language_data` is set to the default `data.lang.%%`, the `t` language tag will print out the strings `data.lang.en.welcome` and `data.lang.en.message` as well as `data.lang.de.welcome` and `data.lang.de.message`.
