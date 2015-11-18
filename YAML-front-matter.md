@@ -19,3 +19,17 @@ subset: home
 Upon build, the plugin will create two separate translations into `/en` and `/de` subdirectories within the destination directory with an identical filename.
 
 Provided that `language_data` is set to the default `data.lang.%%`, the `t` language tag will print out the strings `data.lang.en.welcome` and `data.lang.en.message` as well as `data.lang.de.welcome` and `data.lang.de.message`.
+
+For this example, only one language file, `lang.yml` living in the `_data` directory is needed:
+
+```
+---
+en:
+  home:
+    welcome: Welcome to my example home page
+    message: This is my example home page powered by the Jekyll language plugin.
+de:
+  home:
+    welcome: Willkommen auf meiner Beispielhomepage
+    message Dies ist meine Beispielhomepage getrieben vom Jekyll-Sprachplugin.
+```
