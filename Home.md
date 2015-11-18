@@ -8,3 +8,12 @@ Welcome to the Jekyll Language Plugin Wiki! Here, you will learn how to setup th
 * Supports localized dates via liquid filter
 * Works with `jekyll serve --watch`
 * Supports includes translated into multiple languages
+
+## Table of Contents
+
+* [[Getting-Started]]
+* [[YAML-front-matter]]
+* [[Translation-of-Layouts]]
+* [[Translation-Liquid-Tag]]
+* [[Language-Specific-Include-Tag]]
+* [[Date-Translation-Liquid-Tag]]
