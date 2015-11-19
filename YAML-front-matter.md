@@ -33,3 +33,7 @@ de:
     welcome: Willkommen auf meiner Beispielhomepage
     message Dies ist meine Beispielhomepage getrieben vom Jekyll-Sprachplugin.
 ```
+
+## URLs and Permalinks
+
+By default, the plugin will create a subdirectory for each language within the destination directory. For the example above, two subdirectories are created, `/en` and `/de`. You can override this behavior by using permalinks. Permalinks work normally except the `:language` placeholder is available additionally.
