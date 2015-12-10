@@ -1,3 +1,5 @@
+![](https://github.com/vwochnik/jekyll-language-plugin/blob/master/images/jekyll-i18n-logo.svg)
+
 Welcome to the Jekyll Language Plugin Wiki! Here, you will learn how to setup the plugin, how to configure it to work properly with Jekyll and how to use its filters and tags optimally.
 
 ## Features
