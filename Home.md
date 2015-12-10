@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/vwochnik/jekyll-language-plugin/master/images/jekyll-i18n-logo.png" align="center" alt="Jekll Language Plugin">
+<div align="center">
+<img src="https://raw.githubusercontent.com/vwochnik/jekyll-language-plugin/master/images/jekyll-i18n-logo.png" alt="Jekll Language Plugin">
+</div>
 
 Welcome to the Jekyll Language Plugin Wiki! Here, you will learn how to setup the plugin, how to configure it to work properly with Jekyll and how to use its filters and tags optimally.
 
