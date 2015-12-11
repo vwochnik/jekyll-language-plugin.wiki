@@ -37,3 +37,32 @@ de:
 ## URLs and Permalinks
 
 By default, the plugin will create a subdirectory for each language within the destination directory. For the example above, two subdirectories are created, `/en` and `/de`. You can override this behavior by using permalinks. Permalinks work normally except the `:language` placeholder is available additionally.
+
+```
+permalink: /:language/path/to/file.html
+```
+
+### Localized URLs
+
+Currently, localized URLs only work with pages since I don't see an inherent need to make it work with posts which have their own `slug` mechanism.
+
+For every page that has the `subset` key set in its front-matter, the plugin will make every translation (key-value) within that subset available as a `t.`-prefixed placeholder. However, there is no support for recursive subsets as there is in the `t` translation liquid tag.
+
+#### Example
+
+Add the following line to the YAML front-matter of the page from the above example:
+
+```
+permalink: /:language/:t.slug.html
+```
+
+Then, extend the language file by the following translations:
+
+```
+en:
+  home:
+    slug: home
+de:
+  home:
+    slug: start
+```
