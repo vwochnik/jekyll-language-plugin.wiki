@@ -8,6 +8,7 @@ Welcome to the Jekyll Language Plugin Wiki! Here, you will learn how to setup th
 * Supports all template languages that your Liquid pipeline supports.
 * Uses liquid tags in your HTML for including translated strings and language-specific includes.
 * Supports localized dates via liquid filter
+* Supports localized URLs
 * Works with `jekyll serve --watch`
 * Supports includes translated into multiple languages
 
