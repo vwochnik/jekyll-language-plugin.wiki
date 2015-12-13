@@ -11,6 +11,7 @@ Welcome to the Jekyll Language Plugin Wiki! Here, you will learn how to setup th
 * Supports localized URLs
 * Works with `jekyll serve --watch`
 * Supports includes translated into multiple languages
+* Includes language and date translations for 27 languages
 
 ## Table of Contents
 
