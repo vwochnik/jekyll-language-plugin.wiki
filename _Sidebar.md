@@ -8,3 +8,4 @@
 * [[Language-Specific Include Tag|Language-Specific-Include-Tag]]
 * [[Date Translation Tag|Date-Translation-Liquid-Tag]]
 * [[Language Name Liquid Tag|Language-Name-Liquid-Tag]]
+* [[Custom Data Loaders|Custom-data-loaders]]
