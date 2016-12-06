@@ -31,7 +31,7 @@ en:
 de:
   home:
     welcome: Willkommen auf meiner Beispielhomepage
-    message Dies ist meine Beispielhomepage getrieben vom Jekyll-Sprachplugin.
+    message: Dies ist meine Beispielhomepage getrieben vom Jekyll-Sprachplugin.
 ```
 
 ## URLs and Permalinks
